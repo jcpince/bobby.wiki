@@ -1,5 +1,6 @@
 ### Enable Kernel Sources
 `wget -O enable_kernel_sources.sh http://bit.ly/en_krnl_src`
+
 `bash ./enable_kernel_sources.sh`
 ### Re-install Package
 `sudo apt-get --reinstall install 'ros-*-librealsense'`
