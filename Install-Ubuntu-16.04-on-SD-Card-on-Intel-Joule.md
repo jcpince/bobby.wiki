@@ -3,7 +3,7 @@ Before any first installation, you must make sure that your Joule BIOS firmware 
 
 Install Ubuntu from USB key to SD card on Intel Joules is a 8 steps procedure but prior to applying it, you must make sure that you have all the components connected as follow :
 
-
+![Joule connections](https://github.com/jcpince/bobby/blob/master/res/joule_install_connections_chart.jpg)
 
 
 
